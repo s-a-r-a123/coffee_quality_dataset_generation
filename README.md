@@ -20,7 +20,7 @@ An end-to-end Data Analysis project exploring coffee quality using a synthetic d
 
 ## Project Structure
 coffee-quality-project/
-│
+│                                                                                           
 ├── data/
 ├── generator/
 ├── notebooks/
